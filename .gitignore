@@ -1,0 +1,20 @@
+# Secrets
+.env
+course_api_key.txt
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Generated outputs
+output/
+
+# macOS
+.DS_Store
